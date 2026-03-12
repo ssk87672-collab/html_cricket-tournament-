@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>J.R.P Cricket Tournament Registration</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#1e40af',
+                        secondary: '#dc2626',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+        .player-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-primary text-white shadow-lg">
+        <div class="container mx-auto px-6 py-3">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center space-x-4">
+                    <i data-feather="activity" class="w-8 h-8"></i>
+                    <span class="text-xl font-bold">Cricket Tournament</span>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#" class="hover:text-secondary font-medium">Home</a>
+                    <a href="#" class="hover:text-secondary font-medium">Tournament</a>
+                    <a href="#" class="hover:text-secondary font-medium">Rules</a>
+                    <a href="#" class="hover:text-secondary font-medium">Contact</a>
+                </div>
+                <div class="md:hidden">
+                    <button class="mobile-menu-button">
+                        <i data-feather="menu" class="w-6 h-6"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="bg-gradient-to-r from-primary to-blue-800 text-white py-20">
+        <div class="container mx-auto px-6 text-center">
+            <h1 class="text-4xl md:text-6xl font-bold mb-6">Join The Cricket Tournament</h1>
+            <p class="text-xl md:text-2xl mb-8">Register now for the biggest amateur cricket tournament in jayrampur!</p>
+            <a href="#register" class="bg-secondary hover:bg-red-700 text-white font-bold py-3 px-8 rounded-full text-lg transition duration-300 inline-block">
+                Register Now <i data-feather="arrow-right" class="inline ml-2 w-5 h-5"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- Tournament Info -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">Tournament Details</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-gray-50 p-8 rounded-lg shadow-md text-center">
+                    <div class="bg-primary rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
+                        <i data-feather="calendar" class="w-8 h-8 text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Dates</h3>
+                    <p class="text-gray-600">15th - 30th November 2025</p>
+                </div>
+                <div class="bg-gray-50 p-8 rounded-lg shadow-md text-center">
+                    <div class="bg-primary rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
+                        <i data-feather="map-pin" class="w-8 h-8 text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Venue</h3>
+                    <p class="text-gray-600">jayrampur ????? ???????? </p>
+                </div>
+                <div class="bg-gray-50 p-8 rounded-lg shadow-md text-center">
+                    <div class="bg-primary rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
+                        <i data-feather="award" class="w-8 h-8 text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Prizes</h3>
+                    <p class="text-gray-600">?50,00 Cash + Trophy</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Registration Form -->
+    <section id="register" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">Player Registration</h2>
+            <div class="max-w-2xl mx-auto bg-white p-8 rounded-lg shadow-lg">
+                <form id="registrationForm" class="space-y-6">
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <label for="fullName" class="block text-sm font-medium text-gray-700 mb-1">Full Name</label>
+                            <input type="text" id="fullName" name="fullName" required class="w-full px-4 py-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-primary focus:border-transparent">
+                        </div>
+                        <div>
+                            <label for="email" class="block text-sm font-medium text-gray-700 mb-1">Email</label>
+                            <input type="email" id="email" name="email" required class="w-full px-4 py-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-primary focus:border-transparent">
+                        </div>
+                    </div>
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <label for="phone" class="block text-sm font-medium text-gray-700 mb-1">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" required class="w-full px-4 py-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-primary focus:border-transparent">
+                        </div>
+                        <div>
+                            <label for="age" class="block text-sm font-medium text-gray-700 mb-1">Age</label>
+                            <input type="number" id="age" name="age" min="16" max="50" required class="w-full px-4 py-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-primary focus:border-transparent">
+                        </div>
+                    </div>
+                    <div>
+                        <label for="role" class="block text-sm font-medium text-gray-700 mb-1">Playing Role</label>
+                        <select id="role" name="role" required class="w-full px-4 py-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-primary focus:border-transparent">
+                            <option value="">Select your role</option>
+                            <option value="Batsman">Batsman</option>
+                            <option value="Bowler">Bowler</option>
+                            <option value="All-Rounder">All-Rounder</option>
+                            <option value="Wicket-Keeper">Wicket-Keeper</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label for="experience" class="block text-sm font-medium text-gray-700 mb-1">Years of Experience</label>
+                        <input type="number" id="experience" name="experience" min="0" required class="w-full px-4 py-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-primary focus:border-transparent">
+                    </div>
+                    <div class="pt-4">
+                        <button type="submit" class="w-full bg-secondary hover:bg-red-700 text-white font-bold py-3 px-4 rounded-md transition duration-300">
+                            Register for Tournament
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Registered Players -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">Registered Players</h2>
+            <div class="flex justify-between items-center mb-6">
+                <div class="text-lg">
+                    <span class="font-semibold text-primary">Total Registered:</span>
+                    <span id="totalPlayers" class="ml-2">0</span>
+                </div>
+                <div class="relative">
+                    <input type="text" id="searchPlayer" placeholder="Search players..." class="pl-10 pr-4 py-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-primary focus:border-transparent">
+                    <i data-feather="search" class="absolute left-3 top-2.5 text-gray-400 w-5 h-5"></i>
+                </div>
+            </div>
+            <div id="playersContainer" class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Players will be dynamically inserted here -->
+                <div class="text-center py-8">
+                    <i data-feather="loader" class="w-10 h-10 mx-auto animate-spin text-primary"></i>
+                    <p class="mt-2 text-gray-600">Loading players...</p>
+                </div>
+            </div>
+            <div class="mt-8 text-center">
+                <button id="loadMore" class="bg-primary hover:bg-blue-700 text-white font-medium py-2 px-6 rounded-md transition duration-300 hidden">
+                    Load More Players
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Status Section -->
+    <section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">Tournament Status</h2>
+            <div class="max-w-4xl mx-auto bg-white p-8 rounded-lg shadow-lg">
+                <div class="mb-8">
+                    <h3 class="text-xl font-semibold mb-4 text-primary">Registration Status</h3>
+                    <div class="w-full bg-gray-200 rounded-full h-4">
+                        <div id="registrationProgress" class="bg-secondary h-4 rounded-full" style="width: 30%"></div>
+                    </div>
+                    <div class="flex justify-between mt-2 text-sm text-gray-600">
+                        <span>0 registered</span>
+                        <span>100 spots available</span>
+                    </div>
+                </div>
+                <div class="mb-8">
+                    <h3 class="text-xl font-semibold mb-4 text-primary">Tournament Timeline</h3>
+                    <div class="relative">
+                        <div class="absolute left-4 h-full w-0.5 bg-gray-200"></div>
+                        <div class="space-y-8">
+                            <div class="relative pl-12">
+                                <div class="absolute left-0 w-8 h-8 rounded-full bg-primary flex items-center justify-center">
+                                    <i data-feather="check" class="w-4 h-4 text-white"></i>
+                                </div>
+                                <h4 class="font-medium text-gray-800">Registration Open</h4>
+                                <p class="text-sm text-gray-600 mt-1">15th October - 10th November</p>
+                            </div>
+                            <div class="relative pl-12">
+                                <div class="absolute left-0 w-8 h-8 rounded-full bg-gray-300 flex items-center justify-center">
+                                    <span class="text-sm font-medium">2</span>
+                                </div>
+                                <h4 class="font-medium text-gray-600">Team Announcements</h4>
+                                <p class="text-sm text-gray-500 mt-1">12th November</p>
+                            </div>
+                            <div class="relative pl-12">
+                                <div class="absolute left-0 w-8 h-8 rounded-full bg-gray-300 flex items-center justify-center">
+                                    <span class="text-sm font-medium">3</span>
+                                </div>
+                                <h4 class="font-medium text-gray-600">Tournament Begins</h4>
+                                <p class="text-sm text-gray-500 mt-1">15th November</p>
+                            </div>
+                            <div class="relative pl-12">
+                                <div class="absolute left-0 w-8 h-8 rounded-full bg-gray-300 flex items-center justify-center">
+                                    <span class="text-sm font-medium">4</span>
+                                </div>
+                                <h4 class="font-medium text-gray-600">Finals</h4>
+                                <p class="text-sm text-gray-500 mt-1">30th November</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-xl font-semibold mb-4 text-primary">Check Your Status</h3>
+                    <div class="flex flex-col md:flex-row gap-4">
+                        <input type="email" id="checkEmail" placeholder="Enter your registered email" class="flex-grow px-4 py-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-primary focus:border-transparent">
+                        <button id="checkStatus" class="bg-primary hover:bg-blue-700 text-white font-medium py-2 px-6 rounded-md transition duration-300 whitespace-nowrap">
+                            Check Status
+                        </button>
+                    </div>
+                    <div id="statusResult" class="mt-4 p-4 rounded-md hidden"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Cricket Carnival</h3>
+                    <p class="text-gray-400">The biggest amateur cricket tournament bringing together talent from across the region.</p>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Home</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Registration</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Tournament Rules</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">FAQs</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Contact</h4>
+                    <ul class="space-y-2">
+                        <li class="flex items-start">
+                            <i data-feather="mail" class="w-5 h-5 mt-0.5 mr-2"></i>
+                            <span class="text-gray-400">contact@cricketcarnival.com</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="phone" class="w-5 h-5 mt-0.5 mr-2"></i>
+                            <span class="text-gray-400">+91 98765 43210</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="map-pin" class="w-5 h-5 mt-0.5 mr-2"></i>
+                            <span class="text-gray-400">City Sports Complex, Main Road</span>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Follow Us</h4>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i data-feather="facebook" class="w-6 h-6"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i data-feather="twitter" class="w-6 h-6"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i data-feather="instagram" class="w-6 h-6"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i data-feather="youtube" class="w-6 h-6"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2023 Cricket Carnival. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Player Card Template -->
+    <template id="playerCardTemplate">
+        <div class="player-card bg-white rounded-lg shadow-md overflow-hidden transition duration-300">
+            <div class="p-6">
+                <div class="flex items-center mb-4">
+                    <div class="w-16 h-16 rounded-full bg-primary bg-opacity-10 flex items-center justify-center">
+                        <i data-feather="user" class="w-8 h-8 text-primary"></i>
+                    </div>
+                    <div class="ml-4">
+                        <h3 class="text-lg font-semibold text-gray-800" data-name>Player Name</h3>
+                        <p class="text-sm text-gray-600" data-role>Batsman</p>
+                    </div>
+                </div>
+                <div class="grid grid-cols-2 gap-4 text-sm">
+                    <div>
+                        <p class="text-gray-500">Age</p>
+                        <p class="font-medium" data-age>25</p>
+                    </div>
+                    <div>
+                        <p class="text-gray-500">Experience</p>
+                        <p class="font-medium" data-experience>5 years</p>
+                    </div>
+                </div>
+                <div class="mt-4 pt-4 border-t border-gray-100">
+                    <div class="flex justify-between items-center">
+                        <span class="text-sm text-gray-500">Status</span>
+                        <span class="px-3 py-1 rounded-full text-xs font-medium bg-green-100 text-green-800" data-status>Registered</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </template>
+
+    <script>
+        // Sample data for demonstration
+        const samplePlayers = [
+            { id: 1, name: "Rahul Sharma", email: "rahul@example.com", phone: "9876543210", age: 25, role: "Batsman", experience: 5, status: "Registered" },
+            { id: 2, name: "Vikram Singh", email: "vikram@example.com", phone: "9876543211", age: 28, role: "Bowler", experience: 7, status: "Registered" },
+            { id: 3, name: "Aditya Patel", email: "aditya@example.com", phone: "9876543212", age: 22, role: "All-Rounder", experience: 3, status: "Pending" },
+            { id: 4, name: "Neha Gupta", email: "neha@example.com", phone: "9876543213", age: 24, role: "Wicket-Keeper", experience: 4, status: "Registered" },
+            { id: 5, name: "Priya Yadav", email: "priya@example.com", phone: "9876543214", age: 26, role: "Bowler", experience: 6, status: "Pending" },
+            { id: 6, name: "Amit Kumar", email: "amit@example.com", phone: "9876543215", age: 23, role: "Batsman", experience: 2, status: "Registered" }
+        ];
+
+        document.addEventListener('DOMContentLoaded', function() {
+            feather.replace();
+            
+            // Display sample players
+            const playersContainer = document.getElementById('playersContainer');
+            const playerCardTemplate = document.getElementById('playerCardTemplate');
+            const totalPlayers = document.getElementById('totalPlayers');
+            
+            function renderPlayers(players) {
+                playersContainer.innerHTML = '';
+                
+                players.forEach(player => {
+                    const card = playerCardTemplate.content.cloneNode(true);
+                    const statusClass = player.status === 'Registered' ? 'bg-green-100 text-green-800' : 'bg-yellow-100 text-yellow-800';
+                    
+                    card.querySelector('[data-name]').textContent = player.name;
+                    card.querySelector('[data-role]').textContent = player.role;
+                    card.querySelector('[data-age]').textContent = player.age;
+                    card.querySelector('[data-experience]').textContent = `${player.experience} years`;
+                    card.querySelector('[data-status]').textContent = player.status;
+                    card.querySelector('[data-status]').className = `px-3 py-1 rounded-full text-xs font-medium ${statusClass}`;
+                    
+                    playersContainer.appendChild(card);
+                });
+                
+                totalPlayers.textContent = players.length;
+                feather.replace();
+            }
+            
+            renderPlayers(samplePlayers);
+            
+            // Registration form submission
+            const registrationForm = document.getElementById('registrationForm');
+            registrationForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                const formData = new FormData(registrationForm);
+                const newPlayer = {
+                    id: samplePlayers.length + 1,
+                    name: formData.get('fullName'),
+                    email: formData.get('email'),
+                    phone: formData.get('phone'),
+                    age: parseInt(formData.get('age')),
+                    role: formData.get('role'),
+                    experience: parseInt(formData.get('experience')),
+                    status: "Pending"
+                };
+                
+                samplePlayers.unshift(newPlayer);
+                renderPlayers(samplePlayers);
+                
+                // Update registration progress
+                const progressBar = document.getElementById('registrationProgress');
+                const newWidth = Math.min((samplePlayers.length / 100) * 100, 100);
+                progressBar.style.width = `${newWidth}%`;
+                document.querySelector('.flex.justify-between.mt-2.text-sm.text-gray-600 span:first-child').textContent = `${samplePlayers.length} registered`;
+                
+                // Show success message
+                alert('Registration successful! We will contact you soon.');
+                registrationForm.reset();
+            });
+            
+            // Search functionality
+            const searchPlayer = document.getElementById('searchPlayer');
+            searchPlayer.addEventListener('input', function() {
+                const searchTerm = this.value.toLowerCase();
+                const filteredPlayers = samplePlayers.filter(player => 
+                    player.name.toLowerCase().includes(searchTerm) || 
+                    player.role.toLowerCase().includes(searchTerm)
+                );
+                renderPlayers(filteredPlayers);
+            });
+            
+            // Check status functionality
+            const checkStatus = document.getElementById('checkStatus');
+            const checkEmail = document.getElementById('checkEmail');
+            const statusResult = document.getElementById('statusResult');
+            
+            checkStatus.addEventListener('click', function() {
+                const email = checkEmail.value.trim().toLowerCase();
+                if (!email) return;
+                
+                const player = samplePlayers.find(p => p.email.toLowerCase() === email);
+                
+                if (player) {
+                    statusResult.innerHTML = `
+                        <div class="bg-green-50 text-green-800 p-4 rounded-md">
+                            <div class="flex items-start">
+                                <i data-feather="check-circle" class="w-5 h-5 mt-0.5 mr-2"></i>
+                                <div>
+                                    <h4 class="font-semibold">Registration Found!</h4>
+                                    <p class="text-sm mt-1">Hello ${player.name}, your registration is <span class="font-medium">${player.status}</span>.</p>
+                                    <p class="text-xs mt-2">Player ID: ${player.id} | Role: ${player.role}</p>
+                                </div>
+                            </div>
+                        </div>
+                    `;
+                } else {
+                    statusResult.innerHTML = `
+                        <div class="bg-red-50 text-red-800 p-4 rounded-md">
+                            <div class="flex items-start">
+                                <i data-feather="alert-circle" class="w-5 h-5 mt-0.5 mr-2"></i>
+                                <div>
+                                    <h4 class="font-semibold">Registration Not Found</h4>
+                                    <p class="text-sm mt-1">No registration found with email: ${email}</p>
+                                    <p class="text-xs mt-2">Please check your email or register if you haven't.</p>
+                                </div>
+                            </div>
+                        </div>
+                    `;
+                }
+                
+                statusResult.classList.remove('hidden');
+                feather.replace();
+            });
+        });
+    </script>
+</body>
+</html>
